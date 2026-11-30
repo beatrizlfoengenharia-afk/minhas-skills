@@ -1,6 +1,6 @@
 ---
 name: corte-de-video
-description: Corte "limpo" de vídeo falado de quem usa a skill — tira pausas, tomadas repetidas, "ééé"/"hmm" e estalos, normaliza o volume para -14 LUFS e exporta uma prévia. Use quando mandarem um vídeo para editar, pedir "só o corte", "corta as pausas", "limpa o vídeo" ou citar originais/ e estilo/meu-estilo.md. Sem legenda e sem efeito, a não ser que peçam.
+description: Corte "limpo" de vídeo falado de quem usa a skill — tira pausas, tomadas repetidas, "ééé"/"hmm" e estalos, normaliza o volume para -14 LUFS e exporta uma prévia. Use quando mandarem um vídeo para editar, pedir "só o corte", "corta as pausas", "limpa o vídeo" ou citar originais/ e estilo/meu-estilo.md. Também agenda a publicação pelo HubPost quando pedirem. Sem legenda e sem efeito, a não ser que peçam.
 ---
 
 # Corte de vídeo (meu estilo)
@@ -84,3 +84,13 @@ Salve a lista também em `_tecnico/NOME-cortes.txt` (com tempos precisos em segu
 - Original intacto.
 
 Só diga que terminou depois de conferir, mostrando os números.
+
+## Depois do corte: agendar a publicação (HubPost)
+
+Só quando pedirem para publicar ou agendar. O HubPost é um conector do claude.ai e precisa estar conectado na sessão.
+
+1. Liste as contas conectadas no HubPost. Se a rede desejada não estiver lá ou estiver desconectada, mande ligar em https://hubpost.co/connections e liste de novo depois.
+2. Envie o vídeo pronto (`previas/NOME-corte.mp4`) para a biblioteca do HubPost pela URL de upload. Se o envio desta máquina falhar, mostre o widget de upload para a pessoa subir o arquivo.
+3. Escreva o texto do post e mostre: **conta, rede, texto, vídeo e dia/hora** (com fuso horário).
+4. **Só crie ou agende o post depois do ok.** Post publicado não pode ser editado nem apagado.
+5. Depois de agendar, confirme consultando o post e mostre o status.
