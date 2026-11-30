@@ -2,8 +2,8 @@
 
 Skills do Claude Code para edição de vídeo.
 
-- `corte-de-video/` — corte limpo: tira pausas, tomadas repetidas, "ééé"/"hmm" e estalos; volume em -14 LUFS.
+- `.claude/skills/corte-de-video/` — corte limpo: tira pausas, tomadas repetidas, "ééé"/"hmm" e estalos; volume em -14 LUFS.
 
 ## Como instalar
 
-Copie a pasta da skill para `~/.claude/skills/` (vale para todos os projetos) ou para `.claude/skills/` dentro do projeto.
+Ela carrega sozinha em qualquer sessão do Claude Code aberta com este repositório. Para usar em outro lugar, copie `.claude/skills/corte-de-video/` para `~/.claude/skills/`.
